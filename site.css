@@ -35,20 +35,29 @@ nav {height:76px; justify-content:space-between}
 .tag,.meta,.section-head small,.callout {text-transform:uppercase; font:600 14px/1.35 var(--mono); letter-spacing:.1em; color:var(--cyan)}
 .tag span {display:inline-block; width:34px; height:2px; margin-right:14px; background:currentColor}
 h1 {width:min(100%,450px); margin:27px 0 25px; color:#fff8eb}
-h1 svg {display:block; width:100%; filter:drop-shadow(0 3px 17px #0209113d)}
+h1 img {display:block; width:100%; height:auto; filter:drop-shadow(0 3px 17px #0209113d)}
 .intro {max-width:450px; font-size:clamp(17px,1.36vw,20px); line-height:1.53; color:#dae4ee; text-shadow:0 2px 8px #000}
-.download {gap:14px; justify-content:center; width:fit-content; max-width:100%; color:#090f16; font-size:18px; font-weight:720; background:var(--gold); padding:16px 31px 17px; margin:32px 0 14px; clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%); transition:background .16s}
+.actions {display:flex; flex-wrap:wrap; gap:12px; margin:30px 0 17px}
+.download {gap:12px; justify-content:center; max-width:100%; color:#090f16; font-size:18px; font-weight:720; background:var(--gold); padding:16px 24px 17px; clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%); transition:background .16s}
+.watch {display:flex; align-items:center; justify-content:center; gap:10px; padding:13px 19px; border:1px solid #718898; color:var(--ice); font-weight:600; background:#07121ecc; text-decoration:none}
+.watch svg {color:var(--cyan)}
+.watch:hover {border-color:var(--cyan); color:var(--cyan)}
 .download:hover,.download:focus-visible {color:#000; background:#ffda95}
 .download:focus-visible {box-shadow:inset 0 0 0 4px var(--cyan)}
 .meta {font-size:14px; font-weight:500; letter-spacing:.04em; text-transform:none; color:#e4edf7}
 .meta b {color:var(--gold); padding-inline:5px}
-.verify {color:#aabbcc; font-size:14px; margin-top:5px}
+.verify,.legacy {color:#b8c7d6; font-size:14px; margin-top:5px}
 .verify a {color:var(--ice)}
 .verify a:hover {color:var(--gold)}
 .callout {position:absolute; right:0; bottom:30px; font-size:12px; color:white; text-shadow:0 1px 7px #020710}
 .callout i {width:8px; height:8px; transform:rotate(45deg); border:2px solid var(--gold); margin-right:11px}
 em {color:var(--gold); margin-inline:12px; font-style:normal}
-.missions,.help {padding-block:clamp(46px,5vw,78px)}
+.trailer,.missions,.help {padding-block:clamp(46px,5vw,78px)}
+.trailer {padding-bottom:0}
+video {display:block; width:100%; height:auto; aspect-ratio:16/9; max-height:75vh; background:#000; outline:1px solid var(--line)}
+.film-note {display:flex; gap:8px 24px; justify-content:space-between; flex-wrap:wrap; margin-top:15px; color:var(--light); font-size:15px}
+.film-note a {color:var(--cyan)}
+.film-note a:hover {color:var(--gold)}
 .section-head {gap:24px; margin:0 0 29px}
 .section-head span {height:1px; flex:auto; background:var(--line)}
 .section-head small {font-weight:400; color:#7996af}
@@ -89,6 +98,16 @@ button:hover {color:var(--gold)}
 form {position:absolute; right:10px; top:10px}
 .gallery {justify-content:space-between; padding:8px; gap:12px; font:15px var(--mono); text-align:center}
 @media (min-width:1800px) {.art img {object-position:50% 33%}}
+@media (min-width:761px) and (max-width:1180px) {
+  .actions {gap:9px}
+  .actions a {font-size:15px; padding:13px 11px; gap:7px}
+  .actions svg {width:17px}
+}
+@media (min-width:761px) and (max-width:900px) {
+  .actions {width:245px}
+  .actions a {width:100%}
+  .art::after {background:linear-gradient(90deg,#020710,#030a15e0 30%,transparent 78%)}
+}
 @media (max-width:1000px) {
   .wrap {width:90%}
   .hero-inner {min-height:550px}
@@ -96,7 +115,8 @@ form {position:absolute; right:10px; top:10px}
   .art img {object-position:35% 50%}
   .links {font-size:14px}
   .intro {font-size:17px}
-  .download {font-size:17px; padding-inline:24px}
+  .brand {font-size:15px; letter-spacing:.12em}
+  .links {gap:17px}
   .grid {gap:17px}
 }
 @media (max-width:760px) {
@@ -105,7 +125,8 @@ form {position:absolute; right:10px; top:10px}
   .brand {font-size:14px; gap:9px; letter-spacing:.13em}
   .brand img {width:32px}
   .links {font-size:13px}
-  .links a:not(.release),.callout {display:none}
+  .links a:not([href="#trailer"]),.callout {display:none}
+  .links a {color:var(--gold)}
   .hero-inner {min-height:0; padding:clamp(180px,53vw,350px) 0 38px}
   .art img {height:clamp(245px,67vw,450px); object-position:0 40%}
   .art::after {height:clamp(247px,68vw,457px); background:linear-gradient(0deg,#020711 2%,rgba(2,7,17,.86) 15%,rgba(2,7,17,0) 50%)}
@@ -114,7 +135,9 @@ form {position:absolute; right:10px; top:10px}
   .tag {font-size:12px}
   .tag span {width:25px; margin-right:10px}
   .intro {font-size:16px; max-width:520px}
-  .download {margin-top:24px; width:min(100%,350px); font-size:clamp(15px,4.5vw,18px); padding:15px 10px}
+  .actions {margin-top:24px; width:min(100%,420px); gap:10px}
+  .download,.watch {width:100%; font-size:clamp(15px,4.5vw,18px); padding:14px 10px}
+  .watch {padding:10px}
   .meta {font-size:13px}
   .section-head {gap:16px; margin-bottom:22px}
   .grid {grid-template-columns:1fr; gap:36px}

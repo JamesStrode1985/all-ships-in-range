@@ -5,23 +5,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#040b14">
-  <title>Night Ferry — Windows playtest</title>
-  <meta name="description" content="Pilot a Kestrel, defend the Gate at Pluto and command a cruiser at Neptune. Download the three-mission Night Ferry playtest for Windows.">
-  <meta property="og:title" content="Night Ferry — Play the prologue">
-  <meta property="og:description" content="Three connected space combat missions from Earth to Neptune. Download the Windows playtest.">
+  <title>All Ships in Range — Trailer and Windows playtest</title>
+  <meta name="description" content="Watch the All Ships in Range trailer and play the three-mission prologue on Windows. Fly a Kestrel at Earth, defend the Gate at Pluto and command a cruiser at Neptune.">
+  <meta property="og:title" content="All Ships in Range — Play the prologue">
+  <meta property="og:description" content="Watch the cinematic trailer and download three connected space combat missions for Windows.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://jamesstrode1985.github.io/night-ferry/images/kestrel.png">
+  <meta property="og:image" content="https://jamesstrode1985.github.io/night-ferry/images/all-ships-in-range.jpg">
+  <meta property="og:image:alt" content="All Ships in Range above the sunlit curve of Earth">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:url" content="https://jamesstrode1985.github.io/night-ferry/">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="site.css">
-  <script defer src="site.js"></script>
+  <link rel="stylesheet" href="site.css?title=asir">
+  <script defer src="site.js?title=asir"></script>
 </head>
 <body>
   <a class="skip" href="#download">Skip to download</a>
   <header>
     <nav class="wrap" aria-label="Main">
-      <a class="brand" href="./"><img src="mark.svg" width="42" height="27" alt="">Night Ferry</a>
+      <a class="brand" href="./"><img src="mark.svg" width="42" height="27" alt="">All Ships in Range</a>
       <div class="links">
+        <a href="#trailer">Trailer</a>
         <a href="#missions">Missions</a>
         <a href="#start">Getting started</a>
         <a class="release" href="https://github.com/JamesStrode1985/night-ferry/releases/latest">Release notes <span aria-hidden="true">↗</span></a>
@@ -34,27 +39,31 @@
       <div class="wrap hero-inner">
         <div class="copy">
           <p class="tag"><span aria-hidden="true"></span> Prologue &nbsp;/&nbsp; Public playtest</p>
-          <h1 id="title">
-            <span class="sr">Night Ferry</span>
-            <svg viewBox="0 0 358 142" fill="currentColor" aria-hidden="true" focusable="false">
-              <path d="M0 64V0h20l37 42V0h16v64H54L16 21v43zm87 0V0h17v64zM130 0h57v14h-50l-3 3v30l3 3h35V39h-24V26h40v38h-58l-12-12V12zm72 0h17v24h36V0h17v64h-17V39h-36v25h-17zm82 0h74v14h-28v50h-18V14h-28z"/>
-              <g transform="translate(0 78)">
-                <path d="M0 0h60v14H17v13h36v14H17v23H0zm70 0h59v14H87v11h37v13H87v12h43v14H70z"/>
-                <path fill-rule="evenodd" id="r" d="M141 0h56l11 11v21l-11 11h-5l19 21h-21l-18-21h-14v21h-17zm17 14v16h30l3-3V17l-3-3z"/>
-                <use href="#r" x="78"/>
-                <path d="M290 0h20l15 23 15-23h18l-25 38v26h-17V38z"/>
-              </g>
-            </svg>
-          </h1>
+          <h1 id="title"><img src="images/all-ships-in-range.svg" width="1430" height="546" alt="All Ships in Range"></h1>
           <p class="intro">A routine patrol turns into first contact. Fight your way from Earth to Neptune in three connected space combat missions.</p>
-          <a class="download" href="https://github.com/JamesStrode1985/night-ferry/releases/download/v0.49.2/NightFerry.exe" aria-describedby="file">
-            <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg>
-            Download for Windows
-          </a>
+          <div class="actions">
+            <a class="download" href="https://github.com/JamesStrode1985/night-ferry/releases/download/v0.49.2/NightFerry.exe" aria-describedby="file legacy">
+              <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg>
+              Download for Windows
+            </a>
+            <a class="watch" href="#trailer"><svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M3 1 16 9 3 17Z"/></svg>Watch trailer</a>
+          </div>
           <p class="meta" id="file">x64 <b>·</b> 249.4 MiB <b>·</b> v0.49.2</p>
+          <p class="legacy" id="legacy">This build opens as <strong>Night Ferry</strong> and keeps your saves.</p>
           <p class="verify">Unsigned playtest &nbsp; <a href="#verify">Check the file</a> &nbsp; <a href="#update">How to update</a></p>
         </div>
         <div class="callout" aria-hidden="true"><i></i> Kestrel Two <em>/</em> Earth orbit</div>
+      </div>
+    </section>
+    <section class="wrap trailer" id="trailer" aria-labelledby="film">
+      <div class="section-head"><h2 id="film">Cinematic trailer</h2><span></span><small>02:15</small></div>
+      <video controls playsinline preload="none" width="1920" height="1080" poster="images/earth-contact.jpg" aria-label="All Ships in Range cinematic trailer">
+        <source src="media/all-ships-in-range.mp4" type="video/mp4">
+        <track kind="captions" src="media/all-ships-in-range.vtt" srclang="en" label="English">
+      </video>
+      <div class="film-note">
+        <p>The trailer includes battles beyond the three missions in the public playtest.</p>
+        <a href="media/all-ships-in-range.mp4">Open MP4 <span aria-hidden="true">↗</span></a>
       </div>
     </section>
     <section class="wrap missions" id="missions" aria-labelledby="campaign">
@@ -93,7 +102,7 @@
         <p>On the same Windows account, choose <strong>Continue</strong> or <strong>Load Game</strong>. Saves and settings stay in <code>%APPDATA%\Godot\app_userdata\Night Ferry</code>. Both versions share this folder. Back it up before switching back to an older build.</p>
       </details>
       <details>
-        <summary>What’s new in 0.49.2?</summary>
+        <summary>How does the automatic update check work?</summary>
         <p>The title screen checks GitHub once per launch. When a newer Windows version is ready, click <strong>Download</strong>, press <kbd>U</kbd> or use <kbd>Y</kbd> on a controller. Your browser downloads the EXE. Close the game and replace the old file yourself.</p>
         <p>Offline play still works. To skip the check entirely, launch with <code>NightFerry.exe -- --offline</code>.</p>
       </details>
@@ -113,7 +122,7 @@
       </details>
     </section>
   </main>
-  <footer><div class="wrap"><span class="brand"><img src="mark.svg" width="34" height="22" alt="">Night Ferry</span>
+  <footer><div class="wrap"><span class="brand"><img src="mark.svg" width="34" height="22" alt="">All Ships in Range</span>
     <a href="NOTICES.txt">Credits and licenses</a><a href="https://github.com/JamesStrode1985/night-ferry/releases">Releases ↗</a>
   </div></footer>
   <dialog aria-label="Mission screenshot">

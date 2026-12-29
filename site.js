@@ -37,3 +37,10 @@ document.querySelectorAll('a[href="#verify"], a[href="#update"]').forEach(link =
 });
 window.addEventListener('hashchange', () => openSection(location.hash));
 openSection(location.hash);
+
+const trailer = document.querySelector('#trailer video');
+document.querySelector('.watch').addEventListener('click', event => {
+  if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  // Let the anchor handle navigation. Native controls remain available if play is blocked.
+  trailer.play().then(() => trailer.focus({preventScroll: true})).catch(() => {});
+});

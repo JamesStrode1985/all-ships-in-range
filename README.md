@@ -1,8 +1,12 @@
-# Night Ferry
+# All Ships in Range
 
 A single-player space combat playtest for Windows x64. The prologue includes three connected missions at Earth, Pluto and Neptune.
 
-**[Playtest website](https://jamesstrode1985.github.io/night-ferry/)** · [Windows releases](https://github.com/JamesStrode1985/night-ferry/releases) · [Credits and notices](NOTICES.txt)
+**[Playtest website](https://jamesstrode1985.github.io/night-ferry/)** · [Watch the trailer](https://jamesstrode1985.github.io/night-ferry/#trailer) · [Windows releases](https://github.com/JamesStrode1985/night-ferry/releases) · [Credits and notices](NOTICES.txt)
+
+[![Watch the All Ships in Range cinematic trailer](images/all-ships-in-range.jpg)](https://jamesstrode1985.github.io/night-ferry/#trailer)
+
+**Night Ferry is now All Ships in Range.** The public 0.49.2 build still opens under the original name. Your saves, download links and update checks keep working. The trailer also shows battles from the wider campaign.
 
 Download **[NightFerry.exe for Windows x64](https://github.com/JamesStrode1985/night-ferry/releases/download/v0.49.2/NightFerry.exe)** (249.4 MiB). It contains the complete prologue. GitHub’s source archives contain the website.
 
@@ -10,7 +14,7 @@ Download **[NightFerry.exe for Windows x64](https://github.com/JamesStrode1985/n
 
 1. Save the executable to a folder on your PC. Version 0.49.2 is unsigned.
 2. Compare its SHA-256 hash with the [release checksum](https://github.com/JamesStrode1985/night-ferry/releases/download/v0.49.2/SHA256SUMS.txt). In PowerShell, from that folder, run `Get-FileHash .\NightFerry.exe -Algorithm SHA256`.
-3. Start Night Ferry. Choose **New Game**, pick an empty slot and follow the highlighted switches to launch.
+3. Run **NightFerry.exe**. Choose **New Game**, pick an empty slot and follow the highlighted switches to launch.
 
 Use **Esc** for controls. Your campaign saves locally.
 
