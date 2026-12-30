@@ -2,9 +2,9 @@
 
 A single-player space combat playtest for Windows x64. The prologue includes three connected missions at Earth, Pluto and Neptune.
 
-**[Playtest website](https://jamesstrode1985.github.io/night-ferry/)** · [Watch the trailer](https://jamesstrode1985.github.io/night-ferry/#trailer) · [Windows releases](https://github.com/JamesStrode1985/night-ferry/releases) · [Credits and notices](NOTICES.txt)
+**[Playtest website](https://jamesstrode1985.github.io/all-ships-in-range/)** · [Watch the trailer](https://jamesstrode1985.github.io/all-ships-in-range/#trailer) · [Windows releases](https://github.com/JamesStrode1985/night-ferry/releases) · [Credits and notices](NOTICES.txt)
 
-[![Watch the All Ships in Range cinematic trailer](images/all-ships-in-range.jpg)](https://jamesstrode1985.github.io/night-ferry/#trailer)
+[![Watch the All Ships in Range cinematic trailer](images/all-ships-in-range.jpg)](https://jamesstrode1985.github.io/all-ships-in-range/#trailer)
 
 **Night Ferry is now All Ships in Range.** Version 0.49.3 brings the new title to the three-mission prologue. Your saves, settings and unlocks carry over. The trailer also shows battles from the wider campaign.
 
